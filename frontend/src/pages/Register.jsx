@@ -20,11 +20,11 @@ const Register = () => {
     }
   return <>
   <form onSubmit={hs} className='max-w-md mx-auto mt-10 p-6 border rounded bg-blue-200'>
-    Name: <input type="text" name='name' placeholder='enter name' onChange={hc} className='w-full p-2 border rounded mb-4' required />
+    Name: <input type="text" name='name' placeholder='Enter Name' onChange={hc} className='w-full p-2 border rounded mb-4' required />
     <br />
-    Email: <input type="email" name='email' placeholder='enter email' onChange={hc} className='w-full p-2 border rounded mb-4' required />
+    Email: <input type="email" name='email' placeholder='Enter Email' onChange={hc} className='w-full p-2 border rounded mb-4' required />
     <br />
-    Password: <input type="password" name='password' placeholder='enter password' onChange={hc} className='w-full p-2 border rounded mb-4' required />
+    Password: <input type="password" name='password' placeholder='Enter Password' onChange={hc} className='w-full p-2 border rounded mb-4' required />
     <br />
     <button type="submit" className='bg-blue-500 text-white px-4 py-2 rounded'>Register</button>
   </form>

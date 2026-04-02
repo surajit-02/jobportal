@@ -20,9 +20,9 @@ const Login = () => {
   return <>
   <form onSubmit={hs} className='max-w-md mx-auto mt-10 p-6 border rounded bg-blue-200'>
     
-    email: <input type="email" name='email' placeholder='enter email' onChange={hc} className='w-full p-2 border rounded mb-4' required />
+    email: <input type="email" name='email' placeholder='Enter Email' onChange={hc} className='w-full p-2 border rounded mb-4' required />
     <br />
-    password: <input type="password" name='password' placeholder='enter password' onChange={hc} className='w-full p-2 border rounded mb-4' required />
+    password: <input type="password" name='password' placeholder='Enter Password' onChange={hc} className='w-full p-2 border rounded mb-4' required />
     <br />
     <button type="submit" className='bg-blue-500 text-white px-4 py-2 rounded'>Login</button>
   </form>
